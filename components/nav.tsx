@@ -41,14 +41,23 @@ export function Nav() {
           ))}
         </ul>
 
-        <a
-          href={links.resume}
-          target="_blank"
-          rel="noreferrer"
-          className="rounded border border-line bg-surface px-3 py-1.5 font-mono text-[0.78rem] text-muted transition-colors hover:border-accent hover:text-accent"
-        >
-          résumé ↗
-        </a>
+        <div className="flex items-center gap-2">
+          <button
+            onClick={() => window.dispatchEvent(new CustomEvent("cmdk:open"))}
+            aria-label="Open command palette"
+            className="hidden items-center gap-1.5 rounded border border-line bg-surface px-2.5 py-1.5 font-mono text-[0.72rem] text-faint transition-colors hover:border-accent hover:text-accent sm:flex"
+          >
+            <span className="text-text">⌘</span>K
+          </button>
+          <a
+            href={links.resume}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded border border-line bg-surface px-3 py-1.5 font-mono text-[0.78rem] text-muted transition-colors hover:border-accent hover:text-accent"
+          >
+            résumé ↗
+          </a>
+        </div>
       </nav>
     </header>
   );
