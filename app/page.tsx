@@ -6,6 +6,7 @@ import { Work } from "@/components/work";
 import { Experience } from "@/components/experience";
 import { Demo } from "@/components/demo";
 import { About, Contact, Footer } from "@/components/contact";
+import { CommandPalette } from "@/components/command-palette";
 
 export default function Home() {
   return (
@@ -24,6 +25,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <CommandPalette />
     </>
   );
 }
